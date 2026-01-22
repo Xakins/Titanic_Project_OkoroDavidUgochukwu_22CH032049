@@ -1,0 +1,6 @@
+Name: IJEH CHUKWUKANMADU STEPHEN
+Matric Number: 22CH032020
+Machine Learning Algorithm Used: Random Forest Classifier
+Model persistence method used: Pickle
+Live URL of the hosted application: https://breastcancer-project-fx31.onrender.com/
+GitHub repository link: https://github.com/Ijehchukwuka/BreastCancer_Project_IjehChukwukanmaduStephen_22CH032020
